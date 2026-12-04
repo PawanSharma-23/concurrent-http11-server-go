@@ -1,0 +1,15 @@
+# Compiled binaries
+/server
+/bin/
+/build/
+
+# Network captures
+*.pcap
+*.pcapng
+
+# OS files
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
